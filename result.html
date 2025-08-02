@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+</head>
+<body>
+    <h2>Prediction Result</h2>
+
+    <p><strong>Predicted Disease:</strong> {{ disease }}</p>
+    <p><strong>Medicines:</strong> {{ medicines | join(', ') }}</p>
+    <p><strong>Doctors:</strong> {{ doctors | join(', ') }}</p>
+    <p><strong>Hospitals:</strong> {{ hospitals | join(', ') }}</p>
+
+    <img src="{{ url_for('static', filename='uploads/' + image) }}" alt="Uploaded Image" width="300">
+
+    <br><br>
+    <a href="{{ url_for('home') }}">Back to Home</a>
+</body>
+</html>
